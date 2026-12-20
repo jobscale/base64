@@ -18,4 +18,12 @@ describe('test base64', () => {
     logger.info({ decoded });
     expect(decoded).toEqual(data.string);
   });
+
+  it('encodes and decodes bytes', () => {
+    const bytes = new Uint8Array([0x00, 0x80, 0xff]);
+    const encoded = base64.encode(bytes);
+
+    expect(encoded).toEqual('AID/');
+    expect(base64.decode(encoded)).toEqual(bytes);
+  });
 });

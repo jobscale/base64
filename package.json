@@ -1,13 +1,13 @@
 {
   "name": "@jobscale/base64",
-  "version": "0.1.4",
+  "version": "1.0.0",
   "description": "@jobscale/base64",
-  "author": "jobscale <jobscale@users.noreply.github.com>",
   "keywords": [
     "base64",
     "atob",
     "btoa"
   ],
+  "author": "jobscale <jobscale@users.noreply.github.com>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/jobscale/base64.git"

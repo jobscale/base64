@@ -1,6 +1,6 @@
 {
   "name": "@jobscale/base64",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "@jobscale/base64",
   "keywords": [
     "base64",
@@ -15,6 +15,9 @@
   "license": "MIT",
   "type": "module",
   "main": "index.js",
+  "engines": {
+    "node": ">=26"
+  },
   "scripts": {
     "pretest": "date -Iseconds",
     "lint": "eslint",
